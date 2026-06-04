@@ -9,3 +9,8 @@ const observer = new IntersectionObserver(entries => {
 }, { threshold: 0.15 });
 
 elements.forEach(el => observer.observe(el));
+document.body.style.overflow = "hidden";
+
+setTimeout(() => {
+  document.body.style.overflow = "auto";
+}, 3000);
